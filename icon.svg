@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="harness-share-arrow" x1="10" y1="7" x2="27" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AC2FF"/>
+      <stop offset="1" stop-color="#4A65E8"/>
+    </linearGradient>
+  </defs>
+  <path d="M18 6.5V23M11.5 13L18 6.5L24.5 13" stroke="url(#harness-share-arrow)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8.5 20.5V25.5C8.5 27.16 9.84 28.5 11.5 28.5H24.5C26.16 28.5 27.5 27.16 27.5 25.5V20.5" stroke="url(#harness-share-arrow)" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

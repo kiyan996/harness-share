@@ -1,0 +1,67 @@
+{
+  "name": "dsh-harness-share",
+  "version": "1.0.12",
+  "description": "Add text, links, images and files from the macOS Share menu to an unsent Harness draft in a selected project and session.",
+  "private": false,
+  "type": "commonjs",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "README.md",
+    "PRIVACY.md",
+    "LICENSE",
+    "docs",
+    "native",
+    "scripts",
+    "test"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js test/*.test.cjs",
+    "build:native": "bash native/build.sh",
+    "package": "bash scripts/package.sh",
+    "audit": "bash scripts/audit-public.sh",
+    "verify:fresh-profiles": "bash scripts/verify-fresh-profiles.sh"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5",
+    "node": ">=22"
+  },
+  "os": [
+    "darwin"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "macos",
+    "share-extension",
+    "wechat",
+    "finder"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

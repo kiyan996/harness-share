@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+  <key>CFBundleDisplayName</key><string>Harness</string>
+  <key>CFBundleExecutable</key><string>HarnessShareExtension</string>
+  <key>CFBundleIdentifier</key><string>dev.harness-share.macos.share-extension</string>
+  <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+  <key>CFBundleName</key><string>Harness</string>
+  <key>CFBundlePackageType</key><string>XPC!</string>
+  <key>CFBundleSupportedPlatforms</key><array><string>MacOSX</string></array>
+  <key>CFBundleShortVersionString</key><string>1.0.12</string>
+  <key>CFBundleVersion</key><string>18</string>
+  <key>LSMinimumSystemVersion</key><string>12.0</string>
+  <key>NSAppTransportSecurity</key>
+  <dict><key>NSAllowsLocalNetworking</key><true/></dict>
+  <key>NSExtension</key>
+  <dict>
+    <key>NSExtensionPointIdentifier</key><string>com.apple.share-services</string>
+    <key>NSExtensionPrincipalClass</key><string>ShareViewController</string>
+    <key>NSExtensionAttributes</key>
+    <dict>
+      <key>NSExtensionActivationRule</key>
+      <dict>
+        <key>NSExtensionActivationDictionaryVersion</key><integer>2</integer>
+        <key>NSExtensionActivationSupportsText</key><true/>
+        <key>NSExtensionActivationSupportsAttachmentsWithMaxCount</key><integer>20</integer>
+        <key>NSExtensionActivationSupportsWebURLWithMaxCount</key><integer>10</integer>
+        <key>NSExtensionActivationSupportsWebPageWithMaxCount</key><integer>1</integer>
+        <key>NSExtensionActivationSupportsFileWithMaxCount</key><integer>20</integer>
+        <key>NSExtensionActivationSupportsImageWithMaxCount</key><integer>20</integer>
+        <key>NSExtensionActivationSupportsMovieWithMaxCount</key><integer>10</integer>
+      </dict>
+    </dict>
+  </dict>
+</dict>
+</plist>
